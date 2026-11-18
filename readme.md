@@ -12,6 +12,11 @@ Here you'll find the following:
 - Keep a [changelog](https://github.com/CodaBool/map-foss/blob/main/changelog.md) of features
 - A [wiki](https://github.com/CodaBool/map-foss/wiki) for common questions
 
+# **💾 Manifest URL**
+
+```md
+https://raw.githubusercontent.com/CodaBool/map-foss/main/module.json
+```
 # **🔎 Details**
 
 The official module to integrate with [Stargazer](https://the-cartographer.vercel.app).
