@@ -22,6 +22,9 @@
      \________________________________\     ()   \o o/   ()
       *********************************     ()           ()
 </pre>
+# Version 0.0.9
+- fix the module failing to load at all (no settings, no map button) caused by a bad import statement
+
 # Version 0.0.7
 - fix an issue where stargazer password could not be saved
 

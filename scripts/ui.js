@@ -8,7 +8,6 @@ import {
   estimateFileSize,
   hashStringToColor,
   injectedFunc,
-  SALT,
   useDeprecatedClickListener,
   ensureSystemMap,
 } from "./util.js"
